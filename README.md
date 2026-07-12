@@ -3,6 +3,8 @@
 Small, live-updating Windows desktop widgets inspired by the meters at the top of
 [`htop`](https://htop.dev/) and [`nvtop`](https://github.com/Syllo/nvtop).
 
+![GPU widget showing live utilization and memory history](docs/gpu-widget.png)
+
 The widgets sit on the desktop layer, behind normal application windows:
 
 - **CPU widget** — per-logical-core utilization bars, memory usage, total CPU load,
