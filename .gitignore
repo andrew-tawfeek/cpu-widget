@@ -1,0 +1,13 @@
+# Local widget state
+.cpu-load-widget-pos.json
+.gpu-load-widget-pos.json
+
+# PowerShell diagnostics and editor files
+*.log
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+Desktop.ini
+
